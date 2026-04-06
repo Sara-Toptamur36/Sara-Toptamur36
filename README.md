@@ -11,7 +11,6 @@
 ---
 
 ### 👩‍💻 Hakkımda
-### 👩‍💻 Hakkımda
 
 Yapay Zeka ve Veri Mühendisliği öğrencisiyim. 
 
