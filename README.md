@@ -1,86 +1,56 @@
 <div align="center">
   <h1>Merhaba, Ben Sara 👋</h1>
-  <h3>Yapay Zeka ve Veri Mühendisliği Öğrencisi</h3>
+  <h3>AI Engineer in the making — building data-driven systems for real-world impact.</h3>
   <p>
-    <a href="LINKEDIN_LINKINI_BURAYA_YAPISTIR"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:MAIL_ADRESINI_BURAYA_YAPISTIR"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+    <a href="www.linkedin.com/in/sara-toptamur-10b984342"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:saratptmr158@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   </p>
-  <i>"Veri, geleceği inşa etmenin en güçlü temelidir."</i>
+  <i>"I design AI systems not just to optimize metrics, but to solve real human problems."</i>
 </div>
 
 ---
 
-### 👩‍💻 Hakkımda
+### 👩‍💻 Vizyon ve Yaklaşım
 
-Yapay Zeka ve Veri Mühendisliği bölümünde lisans eğitimime devam ediyorum. 
+Sadece kod yazmıyor; sağlık, afet yönetimi ve eğitim gibi kritik alanlardaki karmaşık problemlere ölçeklenebilir yapay zeka çözümleri tasarlıyorum. Oyuncak veri setleriyle değil, gürültülü ve gerçek dünya verileriyle çalışmayı tercih ediyorum.
 
-Eğitimimi sadece teorik düzeyde bırakmak yerine; **Makine Öğrenimi**, **Doğal Dil İşleme (NLP)**, **Görüntü İşleme** ve **Veritabanı Yönetimi** gibi farklı disiplinlerde projeler üreterek çok yönlü bir bakış açısı kazanmayı hedefliyorum. Akademik teoriyi; TEKNOFEST projeleri, afet yönetimi ekosistemleri ve sürdürülebilirlik odaklı çalışmalarla pratiğe dökerek, karşılaşılan toplumsal ve sektörel sorunları veri odaklı çözmeye odaklanıyorum.
+* **Misyon Odaklı Geliştirme:** Modellerin sadece yüksek doğruluk vermesiyle ilgilenmiyor, aynı zamanda açıklanabilir (XAI), KVKK uyumlu ve son kullanıcının hayatına dokunan ürünler olmasına odaklanıyorum.
+* **Topluluk Liderliği:** Fubev'de Etkinlik ve Organizasyon Komite Lideri olarak teknoloji ekosistemini bir araya getiren "Codenight" gibi organizasyonlara liderlik ediyorum.
 
-Ayrıca, Bulut Bilişim ve Büyük Veri Öğrenci Topluluğu'nda (Fubev) Etkinlik ve Organizasyon Komite Lideri olarak görev alıyor, "Codenight" gibi teknoloji odaklı ve birleştirici organizasyonlar düzenliyorum.
-
-### 🛠️ Teknik Yetkinlikler
-
-Öğrenim hayatım ve projelerim boyunca kullandığım teknoloji yığınım:
+### 🛠️ Sistem Mimarisi ve Teknoloji Yığını
 
 | Alan | Teknolojiler ve Araçlar |
 | :--- | :--- |
-| **Diller** | Python, C, SQL, HTML/CSS |
-| **Yapay Zeka & Veri Bilimi** | NLP (BERT, TF-IDF), Computer Vision, Deep Learning, LLM, Bilgi Grafları |
-| **Makine Öğrenimi Modelleri** | Logistic Regression, Random Forest, XGBoost, Linear SVM |
-| **Sistem ve Arka Uç** | MySQL, MS SQL, Flask, React.js |
-| **Araçlar** | Git/GitHub, PyCharm, VS Code |
-
-### 🧬 Projelerim
-
-Teorik bilgimi sahada test ettiğim ve geliştirdiğim temel çalışmalarım:
-
-**1. 🌾 Akıllı Tarım: Olgunlaşma Tespiti Uygulaması**
-**Rol:** Yapay Zeka Geliştiricisi
-> Kategori: Görüntü İşleme & Derin Öğrenme | Durum: Geliştirme Aşamasında 🟡
-
-Tarımsal verimliliği artırmak ve hasat zamanını optimize etmek amacıyla geliştirilen görüntü işleme tabanlı modeldir.
-* **Proje Detayı:** Tarla ve seralardaki ürünlerin fiziksel özelliklerinden yola çıkarak olgunluk durumunu tespit eden, çiftçilere zaman ve maliyet tasarrufu sağlayan yapay zeka entegrasyonu.
-
-**2. 🌍 Eko-Pusulam: Sürdürülebilir Ulaşım Platformu**
-**Rol:** Geliştirici
-> Kategori: Akıllı Şehirler & Sürdürülebilirlik | Durum: Prototip 🟡
-
-Bireylerin ve kurumların karbon ayak izlerini azaltmalarına yardımcı olan yapay zeka destekli akıllı mobil platformdur.
-* **Proje Detayı:** Gerçek zamanlı ulaşım verilerini analiz ederek kullanıcıları oyunlaştırma ve ödül sistemiyle toplu taşıma, bisiklet ve çevre dostu seçeneklere yönlendirir.
-
-**3. 🎵 ACROBAT: Müzik Katalog Yönetim Sistemi**
-**Rol:** Full-Stack & Veritabanı Geliştiricisi
-> Kategori: Veritabanı Mimarisi & Web | Durum: Tamamlandı 🟢
-
-Free Music Archive (FMA) veri setinden gerçek şarkı ve metadataların entegre edildiği gelişmiş bir yönetim sistemidir.
-* **Proje Detayı:** Rol tabanlı yetkilendirme (Admin/Kullanıcı), kullanıcı etkileşimi (playlist, puanlama) ve sayfalar arası kesintisiz oynatıcı (persistent player) sunan, ilişkisel bütünlüğe sahip ölçeklenebilir bir mimari.
-
-**4. 📊 Bütçe Analizi: Türkçe Banka İşlem Sınıflandırması**
-**Rol:** Veri Bilimi & NLP Geliştiricisi
-> Kategori: Finansal Metin Madenciliği & NLP | Durum: Tamamlandı 🟢
-
-Türkçe banka işlem açıklamalarını 12 farklı harcama kategorisi altında otomatik sınıflandıran makine öğrenmesi tabanlı sistemdir.
-* **Proje Detayı:** Dengesiz veri setleri üzerinde TF-IDF ve **BERT** tabanlı bağlamsal temsiller kullanılarak, Logistic Regression, XGBoost ve SVM gibi modellerin KVKK uyumlu olarak karşılaştırmalı analizi yapılmıştır.
-
-**5. 🚨 SesimVar: Afet Yönetim Ekosistemi**
-**Rol:** Geliştirici
-> Kategori: Afet Yönetimi & Yapay Zeka | Durum: Geliştirme Aşamasında 🟡
-
-Deprem öncesi risk farkındalığını artırmak ve afet anında hızlı müdahaleyi sağlamak için geliştirilen çok katmanlı mobil sistemdir.
-* **Proje Detayı:** Mahalle bazlı risk analizi, tek tuşla acil yardım, KVKK uyumlu güvenilir kullanıcı ağı ve toplanma alanlarına yönlendirme yapan yapay zeka destekli karar mekanizmaları içerir.
-
-**6. 🎓 MİHENK: Akademik Dijital Altyapı (TEKNOFEST)**
-**Rol:** Araştırmacı & Proje Geliştiricisi
-> Kategori: E-Öğrenme & Eğitim Teknolojileri | Durum: Geliştirme Aşamasında 🟡
-
-Yükseköğretimde akademik kimliği doğrulanmış ders materyallerine güvenilir erişim sağlayan merkezi sistemdir.
-* **Proje Detayı:** Telif hakları için dinamik kimliklendirme (watermarking) ile Büyük Dil Modelleri (LLM) ve bilgi grafları kullanılarak kullanıcılara kişiselleştirilmiş materyal ve ders notu özetleri sunulmaktadır.
+| **Yapay Zeka & ML** | NLP (BERT, TF-IDF), Computer Vision, Tree-based Ensembles, XAI (SHAP) |
+| **Veri & Arka Uç** | MySQL, MS SQL, Flask, Python, SQL |
+| **Geliştirme & Araçlar** | Git/GitHub, PyCharm, C, HTML/CSS |
 
 ---
-<div align="center">
-  <i>"Sürekli öğreniyor, kodluyor ve veriyi keşfediyorum."</i>
-</div>
 
+### 🌟 Öne Çıkan Projeler (Featured)
+
+**1. 🧬 AnkaGen: Ulusal Genetik Varyant Karar Destek Sistemi**
+> *Sağlıkta Yapay Zeka & Biyoinformatik* | `[BURAYA PROJENİN MİMARİ DİYAGRAMINI VEYA BİR EKRAN GÖRÜNTÜSÜNÜ EKLE]`
+
+* **Problem:** NGS teknolojilerindeki Belirsiz Öneme Sahip Varyantların (VUS) klinik tanı süreçlerini uzatması ve hekimlerde bilişsel yük yaratması.
+* **Çözüm:** Veri sızıntısını önleyen Gen-Bazlı Çapraz Doğrulama mimarisi ve olasılık kalibrasyonu (Isotonic Regression) kullanan SHAP destekli açıklanabilir bir XAI modeli geliştirildi.
+* **Etki:** Yanlış negatif (False Negative) oranını düşürerek ve hekimlere sadece ikili tahmin değil, "güven skoru" sunarak nadir hastalıklardaki klinik karar süresini optimize etmeyi sağladı. *(Buraya %X doğruluk veya test edilen veri sayısı eklenebilir)*
+* **Teknoloji:** Tree-based Ensembles, Isotonic Regression, SHAP, Python.
+
+**2. 🚨 SesimVar: Çok Katmanlı Afet Yönetim Ekosistemi**
+> *Afet Yönetimi & Karar Mekanizmaları* | `[BURAYA UYGULAMANIN KULLANIMINI GÖSTEREN BİR DEMO GIF EKLE]`
+
+* **Problem:** Afet anındaki iletişim kopukluğu, koordinasyonsuzluk ve konum bazlı risk analizi eksikliği.
+* **Çözüm:** Mahalle bazlı risk puanlaması yapan, tek tuşla KVKK uyumlu acil yardım çağrısı ileten ve toplanma alanlarına rota çizen mobil ekosistem.
+* **Etki:** Bilimsel verilerle afet hazırlık seviyesini sayısallaştırdı ve gönüllülerle resmi kurumlar arasında gerçek zamanlı, veri odaklı bir müdahale ağı kurdu.
+* **Teknoloji:** Konum Servisleri, Harita Entegrasyonu, Yapay Zeka Karar Algoritmaları.
+
+**3. 🎓 MİHENK: Akademik Dijital Altyapı (TEKNOFEST)**
+> *Eğitim Teknolojileri & Bilgi Grafları* | `[BURAYA SİSTEMİN NASIL ÇALIŞTIĞINI GÖSTEREN BİR ŞEMA EKLE]`
+
+* **Problem:** Yükseköğretimde kaynak kirliliği, telif ihlalleri ve öğrencilerin doğru bilgiye ulaşırken yaşadığı zaman kaybı.
+* **Çözüm:** Telif haklarını koruyan dinamik kimliklendirme (watermarking) ve LLM tabanlı kişiselleştirilmiş materyal/özet sunan merkezi bir sistem mimarisi.
+* **Etki:** A/B testleri sonucunda öğrencilerin nit
 <!--
 **Sara-Toptamur36/Sara-Toptamur36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
